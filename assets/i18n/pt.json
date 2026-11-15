@@ -186,6 +186,14 @@
   },
   "volunteering": {
     "title": "Projetos",
+    "openedm": {
+      "title": "openEDM - Energ-IACK Hackathon 2026",
+      "role": "Programador - Desafio 2 «EDM cidadão e soberano»",
+      "description": "Uma ferramenta open source de gestão de dados energéticos que pertence ao município: painel da energia, da água e do CO₂ dos seus edifícios, relatório de qualidade dos dados, mapa 3D dos dados públicos dos edifícios, uma página para os habitantes, autenticação com quatro perfis, em francês e inglês. Construída sobre os dados de um município fictício e dados públicos de Genebra (Python, FastAPI, PostgreSQL, three.js, Docker).",
+      "link": "Aplicação online",
+      "codeLink": "Código fonte",
+      "dates": "Novembro de 2026"
+    },
     "genevaHackathon": {
       "title": "Swiss {ai} Weeks Geneva Hackathon 2026",
       "role": "Programador principal - Desafio do CICV",
