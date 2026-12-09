@@ -186,9 +186,17 @@
   },
   "volunteering": {
     "title": "Projets",
+    "brickInspector": {
+      "title": "SO-101 Brick Inspector - Intel Physical AI Challenge 2026",
+      "role": "Responsable technique - 3e sur 18 équipes (prix de 2 000 EUR)",
+      "description": "Un bras robotique qui saisit des briques Lego, détecte leurs défauts et les trie, construit en 40 heures lors d'un hackathon à Zurich. J'ai dirigé une équipe de 4, collecté les données, participé à l'entraînement des modèles et construit la boucle de contrôle. Le robot a placé 68 briques en 86 essais, et l'énergie par brique a baissé de 55 % (Python, Pi0.5, Anomalib, OpenVINO, Modal).",
+      "link": "Site du projet",
+      "codeLink": "Code source",
+      "dates": "Décembre 2026"
+    },
     "openedm": {
       "title": "openEDM - Energ-IACK Hackathon 2026",
-      "role": "Développeur - Défi 2 « EDM citoyen et souverain »",
+      "role": "Développeur - Équipe lauréate, choisie par le jury",
       "description": "Un outil open source de gestion des données énergétiques qui appartient à la commune : tableau de bord de l'énergie, de l'eau et du CO₂ de ses bâtiments, rapport de qualité des données, carte 3D des données publiques des bâtiments, une page pour les habitant·e·s, connexion avec quatre rôles, en français et en anglais. Construit sur les données d'une commune fictive et des données publiques genevoises (Python, FastAPI, PostgreSQL, three.js, Docker).",
       "link": "Application en ligne",
       "codeLink": "Code source",
